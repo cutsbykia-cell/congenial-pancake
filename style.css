@@ -1,0 +1,84 @@
+body {
+  background: #ffe6f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Envelope button */
+#envelopeSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.hidden {
+  display: none;
+}
+#letter {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 90%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+#openEnvelope {
+  font-size: 2rem;
+  padding: 20px 40px;
+  border-radius: 12px;
+  border: none;
+  background: pink;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Letter */
+.letter {
+  padding: 20px;
+  max-width: 90%;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+}
+
+/* Sections */
+section {
+  margin-bottom: 50px;
+}
+
+/* Carousels */
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 15px;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel > div {
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+}
+
+/* Polaroid look */
+.polaroid img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Game area */
+#gameArea {
+  width: 90%;
+  height: 400px;
+  margin: 20px auto;
+  border: 2px solid red;
+  position: relative;
+  overflow: hidden;
+  background: white;
+  border-radius: 12px;
+}
